@@ -45,7 +45,7 @@ Bachelor’s in Computer Science & Engineering – Mansoura University 2024.**
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=flat-square&logo=fastlane&logoColor=black)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahmoud-Elshahatt&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahmoud-Elshahatt&layout=compact&show_icons=true&hide_border=true&rank_icon=github)
 
 
  ## Contact With Me
